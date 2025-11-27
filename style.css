@@ -1,0 +1,102 @@
+/* Global */
+* { box-sizing: border-box; }
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Welcome Page (separate background) */
+.welcome {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  /* Replace with any welcome background you like */
+  background: url('https://images.unsplash.com/photo-1520975922283-3fc1a36fd16f?q=80&w=1600&fit=crop') 
+              no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  padding: 20px;
+}
+
+.welcome-content {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 30px 40px;
+  border-radius: 12px;
+  backdrop-filter: blur(2px);
+}
+
+.welcome h1 { margin: 0 0 12px; }
+.welcome p { margin: 0 0 16px; }
+
+#welcomePage button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Game Page (different background) */
+.game {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Replace with any game background you like */
+  background: url('https://wallpapercave.com/wp/wp2634222.jpg') 
+              no-repeat center center fixed;
+  background-size: cover;
+  padding: 20px;
+}
+
+/* Game container sits on top of game background */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  width: 320px;
+}
+
+.container h1 { margin: 0 0 12px; }
+
+input {
+  padding: 10px;
+  margin-top: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 18px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
+
+/* Action buttons */
+#submitGuess { background-color: #4CAF50; color: white; }
+#playAgain { background-color: #2196F3; color: white; }
+#resetGame { background-color: #f76c6c; color: white; }
+#exitGame { background-color: #555; color: white; }
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* Result text spacing */
+#resultMessage { min-height: 24px; }
